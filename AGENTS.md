@@ -28,3 +28,4 @@
 - Image credits/status follow the current photo; retain originals on background edits, clear credits on replacement.
 - Payment fees use server-only cents shared by quotes/checkout/capture; nullable versions isolate history and payouts exclude fees.
 - Public media requires catalog/reel references; owner/admin reads stay separate. Likes are private; counters aggregate.
+- Supermarket browsing uses separate anonymous, store-scoped paginated reads with short-lived Query caching and visibility-based loading; restore selected cart products independently so other stores and checkout keep their existing behavior.

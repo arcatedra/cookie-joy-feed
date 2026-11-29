@@ -6,10 +6,11 @@
 - [ ] Implementar y verificar solo los dos avisos con pruebas aisladas; marcar corregidos únicamente después de aplicar las protecciones.
 
 ## Rendimiento del Supermercado (29 nov)
-- [ ] Nueva petición: abrir Supermercado sin esperar el catálogo completo, manteniendo el resto intacto. Plan limitado pendiente de aprobación; sin depender de miniaturas no habilitadas.
+- [x] Nueva petición: plan aprobado e implementado; Supermercado abre sin esperar el catálogo completo, con lecturas independientes por categoría, desplazamiento, búsqueda y restauración del carrito. Resto intacto.
 - [x] Medición breve: sin lecturas de visitantes; carga local 14,4 s, respuesta 12,9 s, 1.298 tarjetas; consulta principal media 24 ms. Catálogo completo y enlaces de fotos bloquean la página.
 - [x] Plan aprobado; sin precios, datos, diseño ni publicación.
-- [ ] Implementación detenida según el plan: el servicio de miniaturas devuelve 403 FeatureNotEnabled. Hace falta habilitar transformación de imágenes en Supabase o autorizar continuar solo con scroll, caché y esqueletos; no se cambió la aplicación ni se convirtió masivamente el catálogo.
+- [x] Plan nuevo sustituye el bloqueo anterior: caché breve, carga progresiva y esqueletos con fotos actuales; miniaturas WebP no habilitadas excluidas, sin cambio de plan Supabase ni conversión masiva.
+- [x] Comparación local: apertura 23,23→1,08 s; primeros productos 1,92 s, 20 tarjetas iniciales frente a 1.298. Categoría 20→40 al desplazar, búsqueda global Goya 27 resultados, foto cargada, carrito restaurado y móvil sin desbordamiento; sin errores de navegador. Cinco pruebas aisladas pasan, build OK. Sin pagos, datos modificados ni publicación.
 
 ## Galletas por peso (21 oct)
 - [x] Plan aprobado; usar tabla compartida sin modificar tarifas ni datos existentes.
