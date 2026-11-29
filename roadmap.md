@@ -1,5 +1,10 @@
 # Revisión final antes de apertura
 
+## Dos avisos de seguridad seleccionados (29 nov)
+- [x] Identificados: lectura irrestricta de comentarios y configuración de lotes; sin cambios en permisos ni otros avisos.
+- [ ] Aprobar plan: comentarios de videos disponibles/propios/admin; separar configuración pública de interna. El cierre de configuración requiere lecturas compatibles y publicación manual coordinada para no afectar compras reales.
+- [ ] Implementar y verificar solo los dos avisos con pruebas aisladas; marcar corregidos únicamente después de aplicar las protecciones.
+
 ## Rendimiento del Supermercado (29 nov)
 - [x] Medición breve: sin lecturas de visitantes; carga local 14,4 s, respuesta 12,9 s, 1.298 tarjetas; consulta principal media 24 ms. Catálogo completo y enlaces de fotos bloquean la página.
 - [x] Plan aprobado; sin precios, datos, diseño ni publicación.
