@@ -1,5 +1,10 @@
 # Revisión final antes de apertura
 
+## Rendimiento del Supermercado (29 nov)
+- [x] Medición breve: sin lecturas de visitantes; carga local 14,4 s, respuesta 12,9 s, 1.298 tarjetas; consulta principal media 24 ms. Catálogo completo y enlaces de fotos bloquean la página.
+- [ ] Aprobar plan antes de cambios en varios archivos; sin precios, datos, diseño ni publicación.
+- [ ] Carga por categoría al scroll, miniaturas WebP si el servicio lo admite, caché temporal y esqueletos; una verificación breve sin pagos.
+
 ## Galletas por peso (21 oct)
 - [x] Plan aprobado; usar tabla compartida sin modificar tarifas ni datos existentes.
 - [x] Cotización y checkout comparten cálculo servidor; packs cuentan sus unidades; sin límite independiente de cantidad; carrito/textos ES/EN por peso.
